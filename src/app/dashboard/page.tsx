@@ -125,7 +125,7 @@ export default function Dashboard() {
                     handleSearch();
                     }
                 }}
-                className="flex-1 px-4 py-2.5 text-sm outline-none"
+                className="flex-1 px-4 py-2.5 text-sm outline-none text-black placeholder:text-zinc-400 bg-white"
                 />
 
               <button

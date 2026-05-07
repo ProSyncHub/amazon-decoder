@@ -133,7 +133,7 @@ export default function HomePage() {
                 onChange={(e) =>
                   setEmail(e.target.value)
                 }
-                className="w-full border border-zinc-300 rounded-md px-4 py-3 text-sm outline-none focus:border-orange-500"
+                className="w-full border border-zinc-300 rounded-md px-4 py-3 text-sm text-black placeholder:text-zinc-400 bg-white outline-none focus:border-orange-500"
               />
             </div>
 
@@ -152,7 +152,7 @@ export default function HomePage() {
                     e.target.value
                   )
                 }
-                className="w-full border border-zinc-300 rounded-md px-4 py-3 text-sm outline-none focus:border-orange-500"
+                className="w-full border border-zinc-300 rounded-md px-4 py-3 text-sm text-black placeholder:text-zinc-400 bg-white outline-none focus:border-orange-500"
               />
             </div>
 
